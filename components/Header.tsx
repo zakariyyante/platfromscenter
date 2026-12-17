@@ -29,13 +29,12 @@ export default function Header() {
             <nav className="hidden md:flex items-center gap-8">
               <Link href="/" className="text-xs font-bold text-white hover:text-emerald-400 transition-colors tracking-widest uppercase">Accueil</Link>
               <Link href="#brands" className="text-xs font-bold text-white hover:text-emerald-400 transition-colors tracking-widest uppercase">Classement</Link>
-              <Link href="#guide" className="text-xs font-bold text-white hover:text-emerald-400 transition-colors tracking-widest uppercase">Critères</Link>
               <Link href="#about" className="text-xs font-bold text-white hover:text-emerald-400 transition-colors tracking-widest uppercase">Édition</Link>
             </nav>
           </div>
 
           <div className="flex items-center gap-4">
-            <Link href="#contact" className="hidden sm:block px-4 py-1 text-[9px] font-bold uppercase tracking-widest border border-emerald-400/50 text-emerald-400 hover:bg-emerald-400/10 transition-all rounded-full">
+            <Link href="/contact" className="hidden sm:block px-4 py-1 text-[9px] font-bold uppercase tracking-widest border border-emerald-400/50 text-emerald-400 hover:bg-emerald-400/10 transition-all rounded-full">
               Contact
             </Link>
 
@@ -69,9 +68,8 @@ export default function Header() {
           <div className="md:hidden bg-[#010401] border-b border-white/10 px-6 py-8 flex flex-col gap-6 animate-in slide-in-from-top duration-300">
             <Link href="/" onClick={() => setIsOpen(false)} className="text-sm font-bold text-white tracking-widest">ACCUEIL</Link>
             <Link href="#brands" onClick={() => setIsOpen(false)} className="text-sm font-bold text-white tracking-widest">MARQUES</Link>
-            <Link href="#guide" onClick={() => setIsOpen(false)} className="text-sm font-bold text-white tracking-widest">GUIDE</Link>
             <Link href="#about" onClick={() => setIsOpen(false)} className="text-sm font-bold text-white tracking-widest">À PROPOS</Link>
-            <Link href="#contact" onClick={() => setIsOpen(false)} className="text-sm font-bold text-emerald-400 tracking-widest">CONTACT</Link>
+            <Link href="/contact" onClick={() => setIsOpen(false)} className="text-sm font-bold text-emerald-400 tracking-widest">CONTACT</Link>
           </div>
         )}
       </header>

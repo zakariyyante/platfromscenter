@@ -27,7 +27,7 @@ export default function Footer() {
               <span className="w-4 h-[1px] bg-emerald-400" /> DIVULGATION D&apos;AFFILIATION
             </h4>
             <p className="text-gray-500 text-[10px] leading-loose font-bold tracking-widest uppercase">
-              Platforms Portal opère comme un comparateur indépendant. Des rémunérations affiliées peuvent être perçues auprès des opérateurs mentionnés ici. Ces partenariats peuvent influer sur le classement des enseignes, sans toutefois altérer la neutralité de nos évaluations issues de tests concrets.
+              Platforms Portal est un site d&apos;information affilié et ne propose aucun jeu d&apos;argent. Nous percevons une commission lorsque vous vous inscrivez chez un opérateur via nos liens ; cette rémunération peut influencer l&apos;ordre de présentation. Tous les liens sortants renvoient exclusivement vers des opérateurs agréés par l&apos;Autorité nationale des jeux (ANJ) en France. Interdit aux mineurs de moins de 18 ans.
             </p>
             <div className="flex items-center gap-2 mt-6">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
@@ -42,7 +42,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li><Link href="/" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Accueil</Link></li>
               <li><Link href="#brands" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Marques</Link></li>
-              <li><Link href="#guide" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Guide</Link></li>
+              <li><Link href="/contact" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Contact</Link></li>
               <li><Link href="#about" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">À Propos</Link></li>
             </ul>
           </div>
@@ -52,6 +52,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li><Link href="/privacy" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Confidentialité</Link></li>
               <li><Link href="/terms" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Conditions</Link></li>
+              <li><Link href="/mentions-legales" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Mentions légales</Link></li>
               <li><Link href="/cookies" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Cookies</Link></li>
             </ul>
           </div>
@@ -60,16 +61,14 @@ export default function Footer() {
         {/* Compliance Logos */}
         <div className="flex flex-wrap items-center justify-center gap-10 mb-16 opacity-40 grayscale hover:grayscale-0 transition-all duration-500">
           <Image src="/18+.png" alt="18+" width={40} height={40} className="object-contain" />
-          <Image src="/anj.webp" alt="ANJ" width={60} height={30} className="object-contain" />
-          <Image src="/mediateur.webp" alt="Médiateur des Jeux" width={100} height={40} className="object-contain" />
-          <Image src="/begambleaware.webp" alt="BeGambleAware" width={120} height={30} className="object-contain" />
-          <Image src="/joueurs.webp" alt="Joueurs Info Service" width={140} height={40} className="object-contain" />
+          <a href="https://www.joueurs-info-service.fr/" target="_blank" rel="noopener"><Image src="/joueurs.webp" alt="Joueurs Info Service" width={140} height={40} className="object-contain" /></a>
+          <a href="https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees" target="_blank" rel="noopener" className="text-gray-400 text-[10px] font-bold uppercase tracking-widest underline">Liste officielle des opérateurs agréés (ANJ)</a>
         </div>
 
         {/* Bottom Bar */}
         <div className="text-center border-t border-white/5 pt-10">
           <p className="text-gray-700 text-[9px] font-bold uppercase tracking-[0.2em]">
-            © {currentYear} platformsportal.org • Tous Droits Réservés
+            © {currentYear} www.platformsportal.net • Tous Droits Réservés
           </p>
         </div>
       </div>

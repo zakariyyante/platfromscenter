@@ -23,14 +23,14 @@ export default function DisclaimerBar() {
         {/* Center: Risk Info */}
         <div className="flex-1 max-w-xl text-center lg:text-left">
           <p className="text-[10px] text-gray-500 font-bold uppercase tracking-widest leading-loose">
-            L&apos;utilisation comporte des risques : endettement, isolement, dépendance. Pour être aidé, appelez le <span className="text-white">09 74 75 13 13</span> (appel non surtaxé) ou visitez <Link href="https://www.joueurs-info-service.fr/" className="text-emerald-400 border-b border-emerald-400/30">Service d&apos;Aide</Link>.
+            Les jeux d&apos;argent et de hasard peuvent être dangereux : pertes d&apos;argent, conflits familiaux, addiction… Retrouvez nos conseils sur <Link href="https://www.joueurs-info-service.fr/" className="text-emerald-400 border-b border-emerald-400/30">joueurs-info-service.fr</Link> (<span className="text-white">09 74 75 13 13</span> - appel non surtaxé).
           </p>
         </div>
 
         {/* Right: Regulatory */}
-        <div className="flex items-center justify-center gap-6 border border-white/10 p-4 rounded-xl min-w-[200px] grayscale opacity-50">
-          <Image src="/anj.webp" alt="Régulé par l'ANJ" width={80} height={40} className="object-contain" />
-          <Image src="/mediateur.webp" alt="Médiateur" width={80} height={40} className="object-contain" />
+        <div className="flex flex-col gap-2 text-[10px] font-bold uppercase tracking-widest text-gray-400">
+          <a href="https://anj.fr/offre-de-jeu-et-marche/operateurs-agrees" target="_blank" rel="noopener" className="underline">Opérateurs agréés (anj.fr)</a>
+          <a href="https://www.anj.fr/interdiction-volontaire-de-jeux" target="_blank" rel="noopener" className="underline">Interdiction volontaire de jeux</a>
         </div>
       </div>
     </section>

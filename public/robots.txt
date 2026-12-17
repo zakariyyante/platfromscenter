@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://platformsportal.org/sitemap.xml
+Sitemap: https://www.platformsportal.net/sitemap.xml

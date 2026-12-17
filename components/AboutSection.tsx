@@ -4,11 +4,11 @@ export default function AboutSection() {
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto text-center mb-20">
           <h2 className="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tighter text-white">
-            NOTRE SYSTÈME <span className="tech-gradient-text">D&apos;ANALYSE</span>
+            NOTRE <span className="tech-gradient-text">DÉMARCHE</span>
           </h2>
           <div className="h-1 w-24 bg-emerald-400 mx-auto mb-8 shadow-[0_0_10px_var(--primary)]" />
           <p className="text-gray-400 text-lg font-light leading-relaxed">
-            Nous appliquons un protocole de notation précis s&apos;appuyant sur plus de 50 critères de sélection afin de vous assurer une expérience optimale.
+            Nous présentons uniquement des opérateurs figurant sur la liste officielle de l&apos;ANJ, avec leurs informations légales et les conditions de leurs offres.
           </p>
         </div>
         
@@ -16,15 +16,14 @@ export default function AboutSection() {
           {/* Excellence Analytique */}
           <div className="glass-morphism cyber-border p-10 rounded-sm">
             <h3 className="text-2xl font-black mb-8 text-white uppercase tracking-tight flex items-center gap-4">
-              <span className="text-emerald-400">01.</span> AUDIT DE PERFORMANCE
+              <span className="text-emerald-400">01.</span> CE QUE NOUS VÉRIFIONS
             </h3>
             <ul className="space-y-6">
               {[
-                "Études détaillées réalisées par des spécialistes du marché",
-                "Contrôle permanent des bonus et des offres promotionnelles",
-                "Vérification stricte des délais et méthodes de paiement",
-                "Audit de la sûreté et du respect du cadre réglementaire ANJ",
-                "Protocole de scoring propriétaire Platforms Portal"
+                "Présence de l'opérateur sur la liste officielle des opérateurs agréés de l'ANJ",
+                "Domaine en .fr et catégories de jeux couvertes par l'agrément",
+                "Conditions des offres reprises depuis le site officiel de l'opérateur",
+                "Outils de jeu responsable proposés par l'opérateur"
               ].map((item, i) => (
                 <li key={i} className="flex items-start gap-4 group">
                   <span className="text-emerald-400 mt-1 font-bold">✦</span>
@@ -40,7 +39,7 @@ export default function AboutSection() {
               <span className="text-emerald-400">02.</span> UTILISATION RESPONSABLE
             </h3>
             <p className="text-gray-400 mb-8 leading-relaxed font-light">
-              La sécurité de nos utilisateurs est notre priorité absolue. Nous promouvons uniquement des plateformes qui respectent les normes de sécurité et d&apos;utilisation responsable.
+              La sécurité de nos utilisateurs est notre priorité absolue. Nous ne renvoyons que vers des opérateurs agréés par l&apos;ANJ, qui sont tenus de proposer des outils de modération et d&apos;auto-exclusion.
             </p>
             <div className="space-y-6">
               <a 

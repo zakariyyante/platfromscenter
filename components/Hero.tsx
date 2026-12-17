@@ -1,7 +1,5 @@
-import Image from "next/image";
 
 export default function Hero() {
-  const currentYear = new Date().getFullYear();
 
   return (
     <section className="relative pt-32 pb-20 px-6 overflow-hidden bg-[#010401]">
@@ -14,21 +12,18 @@ export default function Hero() {
       <div className="container mx-auto text-center relative z-10">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-10">
           <span className="text-[11px] font-bold uppercase tracking-[0.3em] text-emerald-400">
-            OBSERVATOIRE FR · ÉDITION {currentYear}
+            GUIDE FR · SITE AFFILIÉ · 18+
           </span>
         </div>
         
         <h1 className="text-5xl md:text-7xl font-bold mb-8 tracking-tight text-white max-w-4xl mx-auto leading-[1.1]">
-          Comparatif des opérateurs plébiscités
+          Paris sportifs : opérateurs agréés par l&apos;ANJ
         </h1>
         
         <p className="text-base md:text-lg text-gray-400 mb-6 max-w-3xl mx-auto leading-relaxed font-light">
-          Passez en revue des promotions contrôlées, des enseignes suivies de près et des alternatives plébiscitées en France. Filtrez selon vos critères et repérez l&apos;offre adaptée sans perdre de temps.
+          Informations sur des opérateurs de paris sportifs titulaires d&apos;un agrément de l&apos;Autorité nationale des jeux (ANJ). Platforms Portal ne propose aucun jeu d&apos;argent et perçoit une commission des opérateurs présentés.
         </p>
 
-        <div className="text-[10px] text-gray-600 uppercase font-bold tracking-widest mb-8">
-          Mise à jour · 5 août {currentYear}
-        </div>
         
         <div className="flex items-center justify-center gap-6 mb-24">
           <svg className="w-6 h-6 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -50,8 +45,8 @@ export default function Hero() {
               </svg>
             </div>
             <div>
-              <h4 className="text-white font-bold text-base uppercase tracking-wider">Licencié</h4>
-              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Réglementé ANJ</p>
+              <h4 className="text-white font-bold text-base uppercase tracking-wider">Opérateurs agréés</h4>
+              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Liste officielle sur anj.fr</p>
             </div>
           </div>
 
@@ -62,8 +57,8 @@ export default function Hero() {
               </svg>
             </div>
             <div>
-              <h4 className="text-white font-bold text-base uppercase tracking-wider">Expertise</h4>
-              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Avis Certifiés</p>
+              <h4 className="text-white font-bold text-base uppercase tracking-wider">Transparence</h4>
+              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Site affilié rémunéré</p>
             </div>
           </div>
 
@@ -72,8 +67,8 @@ export default function Hero() {
               <span className="text-2xl text-gray-400 font-light">$</span>
             </div>
             <div>
-              <h4 className="text-white font-bold text-base uppercase tracking-wider">Rapidité</h4>
-              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Retraits 24h</p>
+              <h4 className="text-white font-bold text-base uppercase tracking-wider">Jeu responsable</h4>
+              <p className="text-[10px] text-gray-500 uppercase tracking-widest mt-1">Interdit aux moins de 18 ans</p>
             </div>
           </div>
         </div>

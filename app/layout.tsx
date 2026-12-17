@@ -6,8 +6,10 @@ import "./globals.css";
 const GA_MEASUREMENT_ID = "AW-18359108026";
 
 export const metadata: Metadata = {
-  title: "Platforms Portal - Les Meilleurs Sites de Jeux en France",
-  description: "Accédez au portail des meilleures plateformes de jeux en France. Critiques d'experts, bonus exclusifs et paiements rapides.",
+  title: "Platforms Portal - Opérateurs de paris sportifs agréés ANJ",
+  metadataBase: new URL("https://www.platformsportal.net"),
+  alternates: { canonical: "/" },
+  description: "Guide d'information sur les opérateurs de paris sportifs agréés par l'ANJ en France. Site affilié, réservé aux 18 ans et plus.",
   icons: {
     icon: "/favicon.svg",
   },
@@ -33,20 +35,6 @@ export default function RootLayout({
             gtag('js', new Date());
             gtag('config', '${GA_MEASUREMENT_ID}');
             
-            function gtag_report_conversion(url) {
-              var callback = function () {
-                if (typeof(url) != 'undefined') {
-                  window.open(url, '_blank');
-                }
-              };
-              gtag('event', 'conversion', {
-                'send_to': '${GA_MEASUREMENT_ID}/gecmCKbt--AcELqDp7JE',
-                'value': 1.0,
-                'currency': 'USD',
-                'event_callback': callback
-              });
-              return false;
-            }
           `}
         </Script>
         

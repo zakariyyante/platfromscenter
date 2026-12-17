@@ -16,7 +16,7 @@ export default function TermsPage() {
               Bienvenue dans le portail <span className="text-emerald-400 font-bold uppercase tracking-widest text-xs">Platforms Portal</span>.
             </p>
             <p>
-              Ces termes et conditions décrivent les règles et règlements pour l&apos;utilisation du site Web de Platforms Portal, situé à l&apos;adresse platformsportal.org.
+              Ces termes et conditions décrivent les règles et règlements pour l&apos;utilisation du site Web de Platforms Portal, situé à l&apos;adresse www.platformsportal.net.
             </p>
             <p>
               En accédant à ce site Web, nous supposons que vous acceptez ces termes et conditions. Ne continuez pas à utiliser Platforms Portal si vous n&apos;acceptez pas de prendre tous les termes et conditions énoncés sur cette page.
