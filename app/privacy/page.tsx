@@ -1,44 +1,61 @@
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import LegalPage from "@/components/LegalPage";
+
+export const metadata = { title: "Politique de confidentialité - Platforms Portal" };
 
 export default function PrivacyPage() {
   return (
-    <div className="flex flex-col min-h-screen">
-      <Header />
-      <main className="flex-grow py-20 px-4">
-        <div className="container mx-auto max-w-3xl glass-morphism cyber-border p-10 md:p-16 rounded-sm">
-          <h1 className="text-4xl md:text-6xl font-black mb-10 text-white uppercase tracking-tighter">
-            Privacy <span className="tech-gradient-text">Protocol</span>
-          </h1>
-          
-          <div className="prose prose-invert max-w-none text-slate-400 space-y-8 font-light">
-            <p className="leading-relaxed">
-              Chez <span className="text-emerald-400 font-bold uppercase tracking-widest text-xs">Platforms Portal</span>, accessible depuis www.platformsportal.net, la protection de vos métadonnées et de votre vie privée est intégrée par défaut dans notre architecture.
-            </p>
+    <LegalPage title="Politique de confidentialité">
+      <p>Dernière mise à jour : 17 décembre 2026.</p>
 
-            <h2 className="text-xl font-bold text-white uppercase mt-8">Fichiers Journaux</h2>
-            <p>
-              Platforms Portal suit une procédure standard d&apos;utilisation des fichiers journaux. Ces fichiers enregistrent les visiteurs lorsqu&apos;ils visitent des sites Web. Toutes les entreprises d&apos;hébergement le font et cela fait partie des analyses des services d&apos;hébergement. Les informations collectées par les fichiers journaux comprennent les adresses de protocole Internet (IP), le type de navigateur, le fournisseur de services Internet (FAI), l&apos;horodatage, les pages de référence/sortie et éventuellement le nombre de clics.
-            </p>
+      <h2 className="text-white font-bold">Responsable du traitement</h2>
+      <p>
+        Stefania Trimarchi, Via Luigi Pirandello, 56, 98028 Santa Teresa di Riva, Italie –{" "}
+        <a className="underline" href="mailto:trichini7112@gmail.com">trichini7112@gmail.com</a>.
+      </p>
 
-            <h2 className="text-xl font-bold text-white uppercase mt-8">Cookies et Balises Web</h2>
-            <p>
-              Comme tout autre site Web, Platforms Portal utilise des &quot;cookies&quot;. Ces cookies sont utilisés pour stocker des informations, notamment les préférences des visiteurs et les pages du site Web auxquelles le visiteur a accédé ou qu&apos;il a visitées. Les informations sont utilisées pour optimiser l&apos;expérience des utilisateurs en personnalisant le contenu de notre page Web en fonction du type de navigateur des visiteurs et/ou d&apos;autres informations.
-            </p>
+      <h2 className="text-white font-bold">Données traitées et finalités</h2>
+      <ul className="list-disc pl-6 space-y-2">
+        <li>
+          <strong>Mesure d&apos;audience</strong> (Vercel Web Analytics) : pages consultées, type d&apos;appareil, pays et clics vers les
+          opérateurs, sous forme agrégée et sans cookie. Base légale : intérêt légitime à mesurer la fréquentation du site.
+        </li>
+        <li>
+          <strong>Mesure des campagnes publicitaires</strong> (balise Google Ads) : identifiants de cookies et informations sur la
+          visite et les clics vers les opérateurs, afin de mesurer l&apos;efficacité de nos annonces. Base légale : votre consentement,
+          recueilli via le bandeau cookies. Sans consentement, aucun cookie publicitaire n&apos;est déposé.
+        </li>
+        <li>
+          <strong>Messages envoyés par e-mail</strong> : votre adresse et le contenu du message, pour vous répondre. Base légale :
+          intérêt légitime.
+        </li>
+      </ul>
+      <p>Le site ne collecte aucune inscription, aucun paiement et aucune donnée de compte joueur.</p>
 
-            <h2 className="text-xl font-bold text-white uppercase mt-8">Politiques de Confidentialité des Tiers</h2>
-            <p>
-              La politique de confidentialité de Platforms Portal ne s&apos;applique pas aux autres annonceurs ou sites Web. Ainsi, nous vous conseillons de consulter les politiques de confidentialité respectives de ces serveurs publicitaires tiers pour des informations plus détaillées. Elle peut inclure leurs pratiques et des instructions sur la manière de se retirer de certaines options.
-            </p>
+      <h2 className="text-white font-bold">Destinataires</h2>
+      <p>
+        Vercel Inc. (hébergement et statistiques) et Google Ireland Ltd (Google Ads, uniquement avec votre consentement). Ces
+        prestataires peuvent traiter des données hors de l&apos;Union européenne dans le cadre de garanties appropriées (clauses
+        contractuelles types ou EU-US Data Privacy Framework). Lorsque vous cliquez sur une offre, vous quittez notre site : le
+        programme d&apos;affiliation de l&apos;opérateur (Entain Partners pour bwin.fr) et l&apos;opérateur appliquent alors leur propre
+        politique de confidentialité.
+      </p>
 
-            <h2 className="text-xl font-bold text-white uppercase mt-8">Consentement</h2>
-            <p>
-              En utilisant notre site Web, vous consentez par la présente à notre politique de confidentialité et acceptez ses conditions.
-            </p>
-          </div>
-        </div>
-      </main>
-      <Footer />
-    </div>
+      <h2 className="text-white font-bold">Durée de conservation</h2>
+      <p>
+        Cookies Google Ads : 13 mois au maximum. Choix relatif aux cookies : 6 mois. E-mails : le temps nécessaire au traitement de
+        votre demande, puis 12 mois au maximum.
+      </p>
+
+      <h2 className="text-white font-bold">Vos droits</h2>
+      <p>
+        Vous disposez d&apos;un droit d&apos;accès, de rectification, d&apos;effacement, de limitation, d&apos;opposition et de retrait de
+        votre consentement à tout moment (bouton « Gérer les cookies » en bas de page). Écrivez à trichini7112@gmail.com. Vous pouvez
+        également introduire une réclamation auprès de la CNIL (cnil.fr) ou du Garante per la protezione dei dati personali
+        (garanteprivacy.it).
+      </p>
+
+      <h2 className="text-white font-bold">Mineurs</h2>
+      <p>Ce site s&apos;adresse exclusivement aux personnes majeures de 18 ans et plus.</p>
+    </LegalPage>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 import "./globals.css";
+import CookieBanner from "@/components/CookieBanner";
 
 const GA_MEASUREMENT_ID = "AW-18359108026";
 
@@ -32,6 +33,13 @@ export default function RootLayout({
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            gtag('consent', 'default', {
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied',
+              analytics_storage: 'denied',
+              wait_for_update: 500
+            });
             gtag('js', new Date());
             gtag('config', '${GA_MEASUREMENT_ID}');
             
@@ -39,6 +47,7 @@ export default function RootLayout({
         </Script>
         
         {children}
+        <CookieBanner />
         <Analytics />
       </body>
     </html>

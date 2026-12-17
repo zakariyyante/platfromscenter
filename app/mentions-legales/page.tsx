@@ -2,17 +2,16 @@ import LegalPage from "@/components/LegalPage";
 
 export const metadata = { title: "Mentions légales - Platforms Portal" };
 
-// TODO (owner): replace every [ ... ] with real data. The publisher name must match
-// the name used in Google Ads advertiser verification and the payments profile.
+// The publisher must match the Google Ads advertiser verification (individual).
 export default function MentionsLegales() {
   return (
     <LegalPage title="Mentions légales">
       <h2 className="text-white font-bold">Éditeur du site</h2>
       <p>
-        [NOM DE LA SOCIÉTÉ OU NOM ET PRÉNOM], [forme juridique], immatriculée sous le numéro [N° D&apos;IMMATRICULATION / SIREN]<br />
-        Adresse : [ADRESSE POSTALE COMPLÈTE]<br />
+        Stefania Trimarchi, personne physique<br />
+        Adresse : Via Luigi Pirandello, 56, 98028 Santa Teresa di Riva, Italie<br />
         E-mail : <a className="underline" href="mailto:trichini7112@gmail.com">trichini7112@gmail.com</a><br />
-        Directeur de la publication : [NOM ET PRÉNOM]
+        Directrice de la publication : Stefania Trimarchi
       </p>
       <h2 className="text-white font-bold">Hébergeur</h2>
       <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis – vercel.com</p>

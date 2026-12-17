@@ -11,7 +11,7 @@ export default function Cookies() {
         <li>Vercel Web Analytics : statistiques de fréquentation agrégées, sans cookie.</li>
       </ul>
       <p>
-        Vous pouvez accepter ou refuser les traceurs publicitaires à tout moment via le bandeau de gestion des cookies.
+        Lors de votre première visite, un bandeau vous permet d&apos;accepter ou de refuser la balise Google Ads ; tant que vous n&apos;avez pas accepté, elle fonctionne sans cookie publicitaire. Vous pouvez modifier votre choix à tout moment via le bouton « Gérer les cookies » en bas de page.
         Pour plus d&apos;informations, consultez notre politique de confidentialité ou contactez trichini7112@gmail.com.
       </p>
     </LegalPage>

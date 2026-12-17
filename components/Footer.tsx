@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ManageCookiesButton from "./ManageCookiesButton";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -54,6 +55,7 @@ export default function Footer() {
               <li><Link href="/terms" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Conditions</Link></li>
               <li><Link href="/mentions-legales" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Mentions légales</Link></li>
               <li><Link href="/cookies" className="text-gray-500 hover:text-white transition-colors text-[11px] font-bold uppercase tracking-widest">Cookies</Link></li>
+              <li><ManageCookiesButton /></li>
             </ul>
           </div>
         </div>

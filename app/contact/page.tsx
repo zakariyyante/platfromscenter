@@ -8,7 +8,8 @@ export default function Contact() {
       <p>Pour toute question concernant le site, une offre présentée ou vos données personnelles :</p>
       <p>
         E-mail : <a className="underline" href="mailto:trichini7112@gmail.com">trichini7112@gmail.com</a><br />
-        Adresse : [ADRESSE POSTALE COMPLÈTE]
+        Éditrice : Stefania Trimarchi<br />
+        Adresse : Via Luigi Pirandello, 56, 98028 Santa Teresa di Riva, Italie
       </p>
       <p>
         Pour une question sur votre compte joueur, contactez directement le service client de l&apos;opérateur concerné.
