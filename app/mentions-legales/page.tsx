@@ -11,7 +11,7 @@ export default function MentionsLegales() {
       <p>
         [NOM DE LA SOCIÉTÉ OU NOM ET PRÉNOM], [forme juridique], immatriculée sous le numéro [N° D&apos;IMMATRICULATION / SIREN]<br />
         Adresse : [ADRESSE POSTALE COMPLÈTE]<br />
-        E-mail : <a className="underline" href="mailto:contact@platformsportal.net">contact@platformsportal.net</a><br />
+        E-mail : <a className="underline" href="mailto:trichini7112@gmail.com">trichini7112@gmail.com</a><br />
         Directeur de la publication : [NOM ET PRÉNOM]
       </p>
       <h2 className="text-white font-bold">Hébergeur</h2>

@@ -12,7 +12,7 @@ export default function Cookies() {
       </ul>
       <p>
         Vous pouvez accepter ou refuser les traceurs publicitaires à tout moment via le bandeau de gestion des cookies.
-        Pour plus d&apos;informations, consultez notre politique de confidentialité ou contactez contact@platformsportal.net.
+        Pour plus d&apos;informations, consultez notre politique de confidentialité ou contactez trichini7112@gmail.com.
       </p>
     </LegalPage>
   );

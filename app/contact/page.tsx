@@ -7,7 +7,7 @@ export default function Contact() {
     <LegalPage title="Contact">
       <p>Pour toute question concernant le site, une offre présentée ou vos données personnelles :</p>
       <p>
-        E-mail : <a className="underline" href="mailto:contact@platformsportal.net">contact@platformsportal.net</a><br />
+        E-mail : <a className="underline" href="mailto:trichini7112@gmail.com">trichini7112@gmail.com</a><br />
         Adresse : [ADRESSE POSTALE COMPLÈTE]
       </p>
       <p>
